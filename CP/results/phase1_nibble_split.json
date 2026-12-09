@@ -1,0 +1,47 @@
+{
+ "cipher": "Splight",
+ "type": "impossible_differential",
+ "method": "CP",
+ "phase": 1,
+ "mode": "nibble",
+ "domain": "nz",
+ "max_in": 1,
+ "max_out": 1,
+ "split": "both",
+ "solver": "gecode",
+ "results": [
+  {
+   "rounds": 11,
+   "status": "SAT",
+   "method": "base",
+   "time": 1.01,
+   "count": 1,
+   "complete": false,
+   "ids": [
+    {
+     "in_pos": [
+      15
+     ],
+     "out_pos": [
+      6
+     ],
+     "in_name": [
+      "R[7]"
+     ],
+     "out_name": [
+      "L[6]"
+     ]
+    }
+   ]
+  },
+  {
+   "rounds": 12,
+   "status": "UNKNOWN",
+   "method": "split-fw",
+   "time": 1203.08,
+   "count": 0,
+   "complete": false,
+   "ids": []
+  }
+ ]
+}

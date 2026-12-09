@@ -1,0 +1,119 @@
+{
+ "cipher": "Splight",
+ "type": "impossible_differential",
+ "method": "CP",
+ "phase": 1,
+ "mode": "bit",
+ "domain": "nz",
+ "max_in": 1,
+ "max_out": 1,
+ "split": "none",
+ "solver": "gecode",
+ "results": [
+  {
+   "rounds": 9,
+   "status": "SAT",
+   "method": "base",
+   "time": 1.07,
+   "count": 1,
+   "complete": false,
+   "ids": [
+    {
+     "in_pos": [
+      63
+     ],
+     "out_pos": [
+      55
+     ],
+     "in_name": [
+      "R31"
+     ],
+     "out_name": [
+      "R23"
+     ],
+     "in": [
+      0,
+      1
+     ],
+     "out": [
+      0,
+      256
+     ]
+    }
+   ]
+  },
+  {
+   "rounds": 10,
+   "status": "SAT",
+   "method": "base",
+   "time": 1.19,
+   "count": 1,
+   "complete": false,
+   "ids": [
+    {
+     "in_pos": [
+      63
+     ],
+     "out_pos": [
+      35
+     ],
+     "in_name": [
+      "R31"
+     ],
+     "out_name": [
+      "R3"
+     ],
+     "in": [
+      0,
+      1
+     ],
+     "out": [
+      0,
+      268435456
+     ]
+    }
+   ]
+  },
+  {
+   "rounds": 11,
+   "status": "SAT",
+   "method": "base",
+   "time": 0.78,
+   "count": 1,
+   "complete": false,
+   "ids": [
+    {
+     "in_pos": [
+      63
+     ],
+     "out_pos": [
+      27
+     ],
+     "in_name": [
+      "R31"
+     ],
+     "out_name": [
+      "L27"
+     ],
+     "in": [
+      0,
+      1
+     ],
+     "out": [
+      16,
+      0
+     ]
+    }
+   ]
+  },
+  {
+   "rounds": 12,
+   "status": "UNSAT",
+   "method": "base",
+   "time": 1.42,
+   "count": 0,
+   "complete": false,
+   "ids": []
+  }
+ ]
+}

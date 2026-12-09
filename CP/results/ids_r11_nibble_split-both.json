@@ -1,0 +1,65 @@
+{
+ "cipher": "Splight",
+ "type": "impossible_differential",
+ "method": "CP",
+ "phase": 2,
+ "mode": "nibble",
+ "domain": "nz",
+ "rounds": 11,
+ "split": "both",
+ "solver": "gecode",
+ "count": 4,
+ "unfinished": [],
+ "pairs": [
+  {
+   "i": 11,
+   "j": 2,
+   "in_name": "R[3]",
+   "out_name": "L[2]",
+   "method": "base",
+   "clashes": [
+    "round  forward(L R)        backward(L R)",
+    "round 5 L[3]: fw=????+ bw=0000",
+    "round 6 R[3]: fw=????+ bw=0000",
+    "round 5 S1[3]: fw=????+ bw=0000",
+    "round 4 T[5]: fw=????+ bw=0000"
+   ]
+  },
+  {
+   "i": 11,
+   "j": 7,
+   "in_name": "R[3]",
+   "out_name": "L[7]",
+   "method": "split-fw",
+   "clashes": [
+    "round  forward(L R)        backward(L R)",
+    "split(forward): round 4 L[2], values = {0,1,2,3,4,5,6,7,8,9,a,b,c,d,e,f}, base clashes = 0"
+   ]
+  },
+  {
+   "i": 15,
+   "j": 3,
+   "in_name": "R[7]",
+   "out_name": "L[3]",
+   "method": "split-fw",
+   "clashes": [
+    "round  forward(L R)        backward(L R)",
+    "split(forward): round 4 L[6], values = {0,1,2,3,4,5,6,7,8,9,a,b,c,d,e,f}, base clashes = 0"
+   ]
+  },
+  {
+   "i": 15,
+   "j": 6,
+   "in_name": "R[7]",
+   "out_name": "L[6]",
+   "method": "base",
+   "clashes": [
+    "round  forward(L R)        backward(L R)",
+    "round 5 L[7]: fw=????+ bw=0000",
+    "round 6 R[7]: fw=????+ bw=0000",
+    "round 5 S1[7]: fw=????+ bw=0000",
+    "round 4 T[1]: fw=????+ bw=0000"
+   ]
+  }
+ ]
+}

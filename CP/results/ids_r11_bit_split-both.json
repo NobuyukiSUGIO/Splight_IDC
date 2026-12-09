@@ -1,0 +1,1327 @@
+{
+ "cipher": "Splight",
+ "type": "impossible_differential",
+ "method": "CP",
+ "phase": 2,
+ "mode": "bit",
+ "domain": "nz",
+ "rounds": 11,
+ "split": "both",
+ "solver": "gecode",
+ "count": 64,
+ "unfinished": [],
+ "pairs": [
+  {
+   "i": 44,
+   "j": 8,
+   "in_name": "R12",
+   "out_name": "L8",
+   "method": "base",
+   "in": [
+    0,
+    524288
+   ],
+   "out": [
+    8388608,
+    0
+   ],
+   "clashes": [
+    "round  forward(L R)        backward(L R)",
+    "round 5 L[3]: fw=????+ bw=0000",
+    "round 6 R[3]: fw=????+ bw=0000",
+    "round 5 S1[3]: fw=????+ bw=0000",
+    "round 4 T[5]: fw=????+ bw=0000"
+   ]
+  },
+  {
+   "i": 44,
+   "j": 9,
+   "in_name": "R12",
+   "out_name": "L9",
+   "method": "base",
+   "in": [
+    0,
+    524288
+   ],
+   "out": [
+    4194304,
+    0
+   ],
+   "clashes": [
+    "round  forward(L R)        backward(L R)",
+    "round 5 L[3]: fw=????+ bw=0000",
+    "round 6 R[3]: fw=????+ bw=0000",
+    "round 5 S1[3]: fw=????+ bw=0000",
+    "round 4 T[5]: fw=????+ bw=0000"
+   ]
+  },
+  {
+   "i": 44,
+   "j": 10,
+   "in_name": "R12",
+   "out_name": "L10",
+   "method": "base",
+   "in": [
+    0,
+    524288
+   ],
+   "out": [
+    2097152,
+    0
+   ],
+   "clashes": [
+    "round  forward(L R)        backward(L R)",
+    "round 5 L[3]: fw=????+ bw=0000",
+    "round 6 R[3]: fw=????+ bw=0000",
+    "round 5 S1[3]: fw=????+ bw=0000",
+    "round 4 T[5]: fw=????+ bw=0000"
+   ]
+  },
+  {
+   "i": 44,
+   "j": 11,
+   "in_name": "R12",
+   "out_name": "L11",
+   "method": "base",
+   "in": [
+    0,
+    524288
+   ],
+   "out": [
+    1048576,
+    0
+   ],
+   "clashes": [
+    "round  forward(L R)        backward(L R)",
+    "round 5 L[3]: fw=????+ bw=0000",
+    "round 6 R[3]: fw=????+ bw=0000",
+    "round 5 S1[3]: fw=????+ bw=0000",
+    "round 4 T[5]: fw=????+ bw=0000"
+   ]
+  },
+  {
+   "i": 44,
+   "j": 28,
+   "in_name": "R12",
+   "out_name": "L28",
+   "method": "split-fw",
+   "in": [
+    0,
+    524288
+   ],
+   "out": [
+    8,
+    0
+   ],
+   "clashes": [
+    "round  forward(L R)        backward(L R)",
+    "split(forward): round 4 L[2], values = {0,1,2,3,4,5,6,7,8,9,a,b,c,d,e,f}, base clashes = 0"
+   ]
+  },
+  {
+   "i": 44,
+   "j": 29,
+   "in_name": "R12",
+   "out_name": "L29",
+   "method": "split-fw",
+   "in": [
+    0,
+    524288
+   ],
+   "out": [
+    4,
+    0
+   ],
+   "clashes": [
+    "round  forward(L R)        backward(L R)",
+    "split(forward): round 4 L[2], values = {0,1,2,3,4,5,6,7,8,9,a,b,c,d,e,f}, base clashes = 0"
+   ]
+  },
+  {
+   "i": 44,
+   "j": 30,
+   "in_name": "R12",
+   "out_name": "L30",
+   "method": "split-fw",
+   "in": [
+    0,
+    524288
+   ],
+   "out": [
+    2,
+    0
+   ],
+   "clashes": [
+    "round  forward(L R)        backward(L R)",
+    "split(forward): round 4 L[2], values = {0,1,2,3,4,5,6,7,8,9,a,b,c,d,e,f}, base clashes = 0"
+   ]
+  },
+  {
+   "i": 44,
+   "j": 31,
+   "in_name": "R12",
+   "out_name": "L31",
+   "method": "split-fw",
+   "in": [
+    0,
+    524288
+   ],
+   "out": [
+    1,
+    0
+   ],
+   "clashes": [
+    "round  forward(L R)        backward(L R)",
+    "split(forward): round 4 L[2], values = {0,1,2,3,4,5,6,7,8,9,a,b,c,d,e,f}, base clashes = 0"
+   ]
+  },
+  {
+   "i": 45,
+   "j": 8,
+   "in_name": "R13",
+   "out_name": "L8",
+   "method": "base",
+   "in": [
+    0,
+    262144
+   ],
+   "out": [
+    8388608,
+    0
+   ],
+   "clashes": [
+    "round  forward(L R)        backward(L R)",
+    "round 5 L[3]: fw=????+ bw=0000",
+    "round 6 R[3]: fw=????+ bw=0000",
+    "round 5 S1[3]: fw=????+ bw=0000",
+    "round 4 T[5]: fw=????+ bw=0000"
+   ]
+  },
+  {
+   "i": 45,
+   "j": 9,
+   "in_name": "R13",
+   "out_name": "L9",
+   "method": "base",
+   "in": [
+    0,
+    262144
+   ],
+   "out": [
+    4194304,
+    0
+   ],
+   "clashes": [
+    "round  forward(L R)        backward(L R)",
+    "round 5 L[3]: fw=????+ bw=0000",
+    "round 6 R[3]: fw=????+ bw=0000",
+    "round 5 S1[3]: fw=????+ bw=0000",
+    "round 4 T[5]: fw=????+ bw=0000"
+   ]
+  },
+  {
+   "i": 45,
+   "j": 10,
+   "in_name": "R13",
+   "out_name": "L10",
+   "method": "base",
+   "in": [
+    0,
+    262144
+   ],
+   "out": [
+    2097152,
+    0
+   ],
+   "clashes": [
+    "round  forward(L R)        backward(L R)",
+    "round 5 L[3]: fw=????+ bw=0000",
+    "round 6 R[3]: fw=????+ bw=0000",
+    "round 5 S1[3]: fw=????+ bw=0000",
+    "round 4 T[5]: fw=????+ bw=0000"
+   ]
+  },
+  {
+   "i": 45,
+   "j": 11,
+   "in_name": "R13",
+   "out_name": "L11",
+   "method": "base",
+   "in": [
+    0,
+    262144
+   ],
+   "out": [
+    1048576,
+    0
+   ],
+   "clashes": [
+    "round  forward(L R)        backward(L R)",
+    "round 5 L[3]: fw=????+ bw=0000",
+    "round 6 R[3]: fw=????+ bw=0000",
+    "round 5 S1[3]: fw=????+ bw=0000",
+    "round 4 T[5]: fw=????+ bw=0000"
+   ]
+  },
+  {
+   "i": 45,
+   "j": 28,
+   "in_name": "R13",
+   "out_name": "L28",
+   "method": "split-fw",
+   "in": [
+    0,
+    262144
+   ],
+   "out": [
+    8,
+    0
+   ],
+   "clashes": [
+    "round  forward(L R)        backward(L R)",
+    "split(forward): round 4 L[2], values = {0,1,2,3,4,5,6,7,8,9,a,b,c,d,e,f}, base clashes = 0"
+   ]
+  },
+  {
+   "i": 45,
+   "j": 29,
+   "in_name": "R13",
+   "out_name": "L29",
+   "method": "split-fw",
+   "in": [
+    0,
+    262144
+   ],
+   "out": [
+    4,
+    0
+   ],
+   "clashes": [
+    "round  forward(L R)        backward(L R)",
+    "split(forward): round 4 L[2], values = {0,1,2,3,4,5,6,7,8,9,a,b,c,d,e,f}, base clashes = 0"
+   ]
+  },
+  {
+   "i": 45,
+   "j": 30,
+   "in_name": "R13",
+   "out_name": "L30",
+   "method": "split-fw",
+   "in": [
+    0,
+    262144
+   ],
+   "out": [
+    2,
+    0
+   ],
+   "clashes": [
+    "round  forward(L R)        backward(L R)",
+    "split(forward): round 4 L[2], values = {0,1,2,3,4,5,6,7,8,9,a,b,c,d,e,f}, base clashes = 0"
+   ]
+  },
+  {
+   "i": 45,
+   "j": 31,
+   "in_name": "R13",
+   "out_name": "L31",
+   "method": "split-fw",
+   "in": [
+    0,
+    262144
+   ],
+   "out": [
+    1,
+    0
+   ],
+   "clashes": [
+    "round  forward(L R)        backward(L R)",
+    "split(forward): round 4 L[2], values = {0,1,2,3,4,5,6,7,8,9,a,b,c,d,e,f}, base clashes = 0"
+   ]
+  },
+  {
+   "i": 46,
+   "j": 8,
+   "in_name": "R14",
+   "out_name": "L8",
+   "method": "base",
+   "in": [
+    0,
+    131072
+   ],
+   "out": [
+    8388608,
+    0
+   ],
+   "clashes": [
+    "round  forward(L R)        backward(L R)",
+    "round 5 L[3]: fw=????+ bw=0000",
+    "round 6 R[3]: fw=????+ bw=0000",
+    "round 5 S1[3]: fw=????+ bw=0000",
+    "round 4 T[5]: fw=????+ bw=0000"
+   ]
+  },
+  {
+   "i": 46,
+   "j": 9,
+   "in_name": "R14",
+   "out_name": "L9",
+   "method": "base",
+   "in": [
+    0,
+    131072
+   ],
+   "out": [
+    4194304,
+    0
+   ],
+   "clashes": [
+    "round  forward(L R)        backward(L R)",
+    "round 5 L[3]: fw=????+ bw=0000",
+    "round 6 R[3]: fw=????+ bw=0000",
+    "round 5 S1[3]: fw=????+ bw=0000",
+    "round 4 T[5]: fw=????+ bw=0000"
+   ]
+  },
+  {
+   "i": 46,
+   "j": 10,
+   "in_name": "R14",
+   "out_name": "L10",
+   "method": "base",
+   "in": [
+    0,
+    131072
+   ],
+   "out": [
+    2097152,
+    0
+   ],
+   "clashes": [
+    "round  forward(L R)        backward(L R)",
+    "round 5 L[3]: fw=????+ bw=0000",
+    "round 6 R[3]: fw=????+ bw=0000",
+    "round 5 S1[3]: fw=????+ bw=0000",
+    "round 4 T[5]: fw=????+ bw=0000"
+   ]
+  },
+  {
+   "i": 46,
+   "j": 11,
+   "in_name": "R14",
+   "out_name": "L11",
+   "method": "base",
+   "in": [
+    0,
+    131072
+   ],
+   "out": [
+    1048576,
+    0
+   ],
+   "clashes": [
+    "round  forward(L R)        backward(L R)",
+    "round 5 L[3]: fw=????+ bw=0000",
+    "round 6 R[3]: fw=????+ bw=0000",
+    "round 5 S1[3]: fw=????+ bw=0000",
+    "round 4 T[5]: fw=????+ bw=0000"
+   ]
+  },
+  {
+   "i": 46,
+   "j": 28,
+   "in_name": "R14",
+   "out_name": "L28",
+   "method": "split-fw",
+   "in": [
+    0,
+    131072
+   ],
+   "out": [
+    8,
+    0
+   ],
+   "clashes": [
+    "round  forward(L R)        backward(L R)",
+    "split(forward): round 4 L[2], values = {0,1,2,3,4,5,6,7,8,9,a,b,c,d,e,f}, base clashes = 0"
+   ]
+  },
+  {
+   "i": 46,
+   "j": 29,
+   "in_name": "R14",
+   "out_name": "L29",
+   "method": "split-fw",
+   "in": [
+    0,
+    131072
+   ],
+   "out": [
+    4,
+    0
+   ],
+   "clashes": [
+    "round  forward(L R)        backward(L R)",
+    "split(forward): round 4 L[2], values = {0,1,2,3,4,5,6,7,8,9,a,b,c,d,e,f}, base clashes = 0"
+   ]
+  },
+  {
+   "i": 46,
+   "j": 30,
+   "in_name": "R14",
+   "out_name": "L30",
+   "method": "split-fw",
+   "in": [
+    0,
+    131072
+   ],
+   "out": [
+    2,
+    0
+   ],
+   "clashes": [
+    "round  forward(L R)        backward(L R)",
+    "split(forward): round 4 L[2], values = {0,1,2,3,4,5,6,7,8,9,a,b,c,d,e,f}, base clashes = 0"
+   ]
+  },
+  {
+   "i": 46,
+   "j": 31,
+   "in_name": "R14",
+   "out_name": "L31",
+   "method": "split-fw",
+   "in": [
+    0,
+    131072
+   ],
+   "out": [
+    1,
+    0
+   ],
+   "clashes": [
+    "round  forward(L R)        backward(L R)",
+    "split(forward): round 4 L[2], values = {0,1,2,3,4,5,6,7,8,9,a,b,c,d,e,f}, base clashes = 0"
+   ]
+  },
+  {
+   "i": 47,
+   "j": 8,
+   "in_name": "R15",
+   "out_name": "L8",
+   "method": "base",
+   "in": [
+    0,
+    65536
+   ],
+   "out": [
+    8388608,
+    0
+   ],
+   "clashes": [
+    "round  forward(L R)        backward(L R)",
+    "round 5 L[3]: fw=????+ bw=0000",
+    "round 6 R[3]: fw=????+ bw=0000",
+    "round 5 S1[3]: fw=????+ bw=0000",
+    "round 4 T[5]: fw=????+ bw=0000"
+   ]
+  },
+  {
+   "i": 47,
+   "j": 9,
+   "in_name": "R15",
+   "out_name": "L9",
+   "method": "base",
+   "in": [
+    0,
+    65536
+   ],
+   "out": [
+    4194304,
+    0
+   ],
+   "clashes": [
+    "round  forward(L R)        backward(L R)",
+    "round 5 L[3]: fw=????+ bw=0000",
+    "round 6 R[3]: fw=????+ bw=0000",
+    "round 5 S1[3]: fw=????+ bw=0000",
+    "round 4 T[5]: fw=????+ bw=0000"
+   ]
+  },
+  {
+   "i": 47,
+   "j": 10,
+   "in_name": "R15",
+   "out_name": "L10",
+   "method": "base",
+   "in": [
+    0,
+    65536
+   ],
+   "out": [
+    2097152,
+    0
+   ],
+   "clashes": [
+    "round  forward(L R)        backward(L R)",
+    "round 5 L[3]: fw=????+ bw=0000",
+    "round 6 R[3]: fw=????+ bw=0000",
+    "round 5 S1[3]: fw=????+ bw=0000",
+    "round 4 T[5]: fw=????+ bw=0000"
+   ]
+  },
+  {
+   "i": 47,
+   "j": 11,
+   "in_name": "R15",
+   "out_name": "L11",
+   "method": "base",
+   "in": [
+    0,
+    65536
+   ],
+   "out": [
+    1048576,
+    0
+   ],
+   "clashes": [
+    "round  forward(L R)        backward(L R)",
+    "round 5 L[3]: fw=????+ bw=0000",
+    "round 6 R[3]: fw=????+ bw=0000",
+    "round 5 S1[3]: fw=????+ bw=0000",
+    "round 4 T[5]: fw=????+ bw=0000"
+   ]
+  },
+  {
+   "i": 47,
+   "j": 28,
+   "in_name": "R15",
+   "out_name": "L28",
+   "method": "split-fw",
+   "in": [
+    0,
+    65536
+   ],
+   "out": [
+    8,
+    0
+   ],
+   "clashes": [
+    "round  forward(L R)        backward(L R)",
+    "split(forward): round 4 L[2], values = {0,1,2,3,4,5,6,7,8,9,a,b,c,d,e,f}, base clashes = 0"
+   ]
+  },
+  {
+   "i": 47,
+   "j": 29,
+   "in_name": "R15",
+   "out_name": "L29",
+   "method": "split-fw",
+   "in": [
+    0,
+    65536
+   ],
+   "out": [
+    4,
+    0
+   ],
+   "clashes": [
+    "round  forward(L R)        backward(L R)",
+    "split(forward): round 4 L[2], values = {0,1,2,3,4,5,6,7,8,9,a,b,c,d,e,f}, base clashes = 0"
+   ]
+  },
+  {
+   "i": 47,
+   "j": 30,
+   "in_name": "R15",
+   "out_name": "L30",
+   "method": "split-fw",
+   "in": [
+    0,
+    65536
+   ],
+   "out": [
+    2,
+    0
+   ],
+   "clashes": [
+    "round  forward(L R)        backward(L R)",
+    "split(forward): round 4 L[2], values = {0,1,2,3,4,5,6,7,8,9,a,b,c,d,e,f}, base clashes = 0"
+   ]
+  },
+  {
+   "i": 47,
+   "j": 31,
+   "in_name": "R15",
+   "out_name": "L31",
+   "method": "split-fw",
+   "in": [
+    0,
+    65536
+   ],
+   "out": [
+    1,
+    0
+   ],
+   "clashes": [
+    "round  forward(L R)        backward(L R)",
+    "split(forward): round 4 L[2], values = {0,1,2,3,4,5,6,7,8,9,a,b,c,d,e,f}, base clashes = 0"
+   ]
+  },
+  {
+   "i": 60,
+   "j": 12,
+   "in_name": "R28",
+   "out_name": "L12",
+   "method": "split-fw",
+   "in": [
+    0,
+    8
+   ],
+   "out": [
+    524288,
+    0
+   ],
+   "clashes": [
+    "round  forward(L R)        backward(L R)",
+    "split(forward): round 4 L[6], values = {0,1,2,3,4,5,6,7,8,9,a,b,c,d,e,f}, base clashes = 0"
+   ]
+  },
+  {
+   "i": 60,
+   "j": 13,
+   "in_name": "R28",
+   "out_name": "L13",
+   "method": "split-fw",
+   "in": [
+    0,
+    8
+   ],
+   "out": [
+    262144,
+    0
+   ],
+   "clashes": [
+    "round  forward(L R)        backward(L R)",
+    "split(forward): round 4 L[6], values = {0,1,2,3,4,5,6,7,8,9,a,b,c,d,e,f}, base clashes = 0"
+   ]
+  },
+  {
+   "i": 60,
+   "j": 14,
+   "in_name": "R28",
+   "out_name": "L14",
+   "method": "split-fw",
+   "in": [
+    0,
+    8
+   ],
+   "out": [
+    131072,
+    0
+   ],
+   "clashes": [
+    "round  forward(L R)        backward(L R)",
+    "split(forward): round 4 L[6], values = {0,1,2,3,4,5,6,7,8,9,a,b,c,d,e,f}, base clashes = 0"
+   ]
+  },
+  {
+   "i": 60,
+   "j": 15,
+   "in_name": "R28",
+   "out_name": "L15",
+   "method": "split-fw",
+   "in": [
+    0,
+    8
+   ],
+   "out": [
+    65536,
+    0
+   ],
+   "clashes": [
+    "round  forward(L R)        backward(L R)",
+    "split(forward): round 4 L[6], values = {0,1,2,3,4,5,6,7,8,9,a,b,c,d,e,f}, base clashes = 0"
+   ]
+  },
+  {
+   "i": 60,
+   "j": 24,
+   "in_name": "R28",
+   "out_name": "L24",
+   "method": "base",
+   "in": [
+    0,
+    8
+   ],
+   "out": [
+    128,
+    0
+   ],
+   "clashes": [
+    "round  forward(L R)        backward(L R)",
+    "round 5 L[7]: fw=????+ bw=0000",
+    "round 6 R[7]: fw=????+ bw=0000",
+    "round 5 S1[7]: fw=????+ bw=0000",
+    "round 4 T[1]: fw=????+ bw=0000"
+   ]
+  },
+  {
+   "i": 60,
+   "j": 25,
+   "in_name": "R28",
+   "out_name": "L25",
+   "method": "base",
+   "in": [
+    0,
+    8
+   ],
+   "out": [
+    64,
+    0
+   ],
+   "clashes": [
+    "round  forward(L R)        backward(L R)",
+    "round 5 L[7]: fw=????+ bw=0000",
+    "round 6 R[7]: fw=????+ bw=0000",
+    "round 5 S1[7]: fw=????+ bw=0000",
+    "round 4 T[1]: fw=????+ bw=0000"
+   ]
+  },
+  {
+   "i": 60,
+   "j": 26,
+   "in_name": "R28",
+   "out_name": "L26",
+   "method": "base",
+   "in": [
+    0,
+    8
+   ],
+   "out": [
+    32,
+    0
+   ],
+   "clashes": [
+    "round  forward(L R)        backward(L R)",
+    "round 5 L[7]: fw=????+ bw=0000",
+    "round 6 R[7]: fw=????+ bw=0000",
+    "round 5 S1[7]: fw=????+ bw=0000",
+    "round 4 T[1]: fw=????+ bw=0000"
+   ]
+  },
+  {
+   "i": 60,
+   "j": 27,
+   "in_name": "R28",
+   "out_name": "L27",
+   "method": "base",
+   "in": [
+    0,
+    8
+   ],
+   "out": [
+    16,
+    0
+   ],
+   "clashes": [
+    "round  forward(L R)        backward(L R)",
+    "round 5 L[7]: fw=????+ bw=0000",
+    "round 6 R[7]: fw=????+ bw=0000",
+    "round 5 S1[7]: fw=????+ bw=0000",
+    "round 4 T[1]: fw=????+ bw=0000"
+   ]
+  },
+  {
+   "i": 61,
+   "j": 12,
+   "in_name": "R29",
+   "out_name": "L12",
+   "method": "split-fw",
+   "in": [
+    0,
+    4
+   ],
+   "out": [
+    524288,
+    0
+   ],
+   "clashes": [
+    "round  forward(L R)        backward(L R)",
+    "split(forward): round 4 L[6], values = {0,1,2,3,4,5,6,7,8,9,a,b,c,d,e,f}, base clashes = 0"
+   ]
+  },
+  {
+   "i": 61,
+   "j": 13,
+   "in_name": "R29",
+   "out_name": "L13",
+   "method": "split-fw",
+   "in": [
+    0,
+    4
+   ],
+   "out": [
+    262144,
+    0
+   ],
+   "clashes": [
+    "round  forward(L R)        backward(L R)",
+    "split(forward): round 4 L[6], values = {0,1,2,3,4,5,6,7,8,9,a,b,c,d,e,f}, base clashes = 0"
+   ]
+  },
+  {
+   "i": 61,
+   "j": 14,
+   "in_name": "R29",
+   "out_name": "L14",
+   "method": "split-fw",
+   "in": [
+    0,
+    4
+   ],
+   "out": [
+    131072,
+    0
+   ],
+   "clashes": [
+    "round  forward(L R)        backward(L R)",
+    "split(forward): round 4 L[6], values = {0,1,2,3,4,5,6,7,8,9,a,b,c,d,e,f}, base clashes = 0"
+   ]
+  },
+  {
+   "i": 61,
+   "j": 15,
+   "in_name": "R29",
+   "out_name": "L15",
+   "method": "split-fw",
+   "in": [
+    0,
+    4
+   ],
+   "out": [
+    65536,
+    0
+   ],
+   "clashes": [
+    "round  forward(L R)        backward(L R)",
+    "split(forward): round 4 L[6], values = {0,1,2,3,4,5,6,7,8,9,a,b,c,d,e,f}, base clashes = 0"
+   ]
+  },
+  {
+   "i": 61,
+   "j": 24,
+   "in_name": "R29",
+   "out_name": "L24",
+   "method": "base",
+   "in": [
+    0,
+    4
+   ],
+   "out": [
+    128,
+    0
+   ],
+   "clashes": [
+    "round  forward(L R)        backward(L R)",
+    "round 5 L[7]: fw=????+ bw=0000",
+    "round 6 R[7]: fw=????+ bw=0000",
+    "round 5 S1[7]: fw=????+ bw=0000",
+    "round 4 T[1]: fw=????+ bw=0000"
+   ]
+  },
+  {
+   "i": 61,
+   "j": 25,
+   "in_name": "R29",
+   "out_name": "L25",
+   "method": "base",
+   "in": [
+    0,
+    4
+   ],
+   "out": [
+    64,
+    0
+   ],
+   "clashes": [
+    "round  forward(L R)        backward(L R)",
+    "round 5 L[7]: fw=????+ bw=0000",
+    "round 6 R[7]: fw=????+ bw=0000",
+    "round 5 S1[7]: fw=????+ bw=0000",
+    "round 4 T[1]: fw=????+ bw=0000"
+   ]
+  },
+  {
+   "i": 61,
+   "j": 26,
+   "in_name": "R29",
+   "out_name": "L26",
+   "method": "base",
+   "in": [
+    0,
+    4
+   ],
+   "out": [
+    32,
+    0
+   ],
+   "clashes": [
+    "round  forward(L R)        backward(L R)",
+    "round 5 L[7]: fw=????+ bw=0000",
+    "round 6 R[7]: fw=????+ bw=0000",
+    "round 5 S1[7]: fw=????+ bw=0000",
+    "round 4 T[1]: fw=????+ bw=0000"
+   ]
+  },
+  {
+   "i": 61,
+   "j": 27,
+   "in_name": "R29",
+   "out_name": "L27",
+   "method": "base",
+   "in": [
+    0,
+    4
+   ],
+   "out": [
+    16,
+    0
+   ],
+   "clashes": [
+    "round  forward(L R)        backward(L R)",
+    "round 5 L[7]: fw=????+ bw=0000",
+    "round 6 R[7]: fw=????+ bw=0000",
+    "round 5 S1[7]: fw=????+ bw=0000",
+    "round 4 T[1]: fw=????+ bw=0000"
+   ]
+  },
+  {
+   "i": 62,
+   "j": 12,
+   "in_name": "R30",
+   "out_name": "L12",
+   "method": "split-fw",
+   "in": [
+    0,
+    2
+   ],
+   "out": [
+    524288,
+    0
+   ],
+   "clashes": [
+    "round  forward(L R)        backward(L R)",
+    "split(forward): round 4 L[6], values = {0,1,2,3,4,5,6,7,8,9,a,b,c,d,e,f}, base clashes = 0"
+   ]
+  },
+  {
+   "i": 62,
+   "j": 13,
+   "in_name": "R30",
+   "out_name": "L13",
+   "method": "split-fw",
+   "in": [
+    0,
+    2
+   ],
+   "out": [
+    262144,
+    0
+   ],
+   "clashes": [
+    "round  forward(L R)        backward(L R)",
+    "split(forward): round 4 L[6], values = {0,1,2,3,4,5,6,7,8,9,a,b,c,d,e,f}, base clashes = 0"
+   ]
+  },
+  {
+   "i": 62,
+   "j": 14,
+   "in_name": "R30",
+   "out_name": "L14",
+   "method": "split-fw",
+   "in": [
+    0,
+    2
+   ],
+   "out": [
+    131072,
+    0
+   ],
+   "clashes": [
+    "round  forward(L R)        backward(L R)",
+    "split(forward): round 4 L[6], values = {0,1,2,3,4,5,6,7,8,9,a,b,c,d,e,f}, base clashes = 0"
+   ]
+  },
+  {
+   "i": 62,
+   "j": 15,
+   "in_name": "R30",
+   "out_name": "L15",
+   "method": "split-fw",
+   "in": [
+    0,
+    2
+   ],
+   "out": [
+    65536,
+    0
+   ],
+   "clashes": [
+    "round  forward(L R)        backward(L R)",
+    "split(forward): round 4 L[6], values = {0,1,2,3,4,5,6,7,8,9,a,b,c,d,e,f}, base clashes = 0"
+   ]
+  },
+  {
+   "i": 62,
+   "j": 24,
+   "in_name": "R30",
+   "out_name": "L24",
+   "method": "base",
+   "in": [
+    0,
+    2
+   ],
+   "out": [
+    128,
+    0
+   ],
+   "clashes": [
+    "round  forward(L R)        backward(L R)",
+    "round 5 L[7]: fw=????+ bw=0000",
+    "round 6 R[7]: fw=????+ bw=0000",
+    "round 5 S1[7]: fw=????+ bw=0000",
+    "round 4 T[1]: fw=????+ bw=0000"
+   ]
+  },
+  {
+   "i": 62,
+   "j": 25,
+   "in_name": "R30",
+   "out_name": "L25",
+   "method": "base",
+   "in": [
+    0,
+    2
+   ],
+   "out": [
+    64,
+    0
+   ],
+   "clashes": [
+    "round  forward(L R)        backward(L R)",
+    "round 5 L[7]: fw=????+ bw=0000",
+    "round 6 R[7]: fw=????+ bw=0000",
+    "round 5 S1[7]: fw=????+ bw=0000",
+    "round 4 T[1]: fw=????+ bw=0000"
+   ]
+  },
+  {
+   "i": 62,
+   "j": 26,
+   "in_name": "R30",
+   "out_name": "L26",
+   "method": "base",
+   "in": [
+    0,
+    2
+   ],
+   "out": [
+    32,
+    0
+   ],
+   "clashes": [
+    "round  forward(L R)        backward(L R)",
+    "round 5 L[7]: fw=????+ bw=0000",
+    "round 6 R[7]: fw=????+ bw=0000",
+    "round 5 S1[7]: fw=????+ bw=0000",
+    "round 4 T[1]: fw=????+ bw=0000"
+   ]
+  },
+  {
+   "i": 62,
+   "j": 27,
+   "in_name": "R30",
+   "out_name": "L27",
+   "method": "base",
+   "in": [
+    0,
+    2
+   ],
+   "out": [
+    16,
+    0
+   ],
+   "clashes": [
+    "round  forward(L R)        backward(L R)",
+    "round 5 L[7]: fw=????+ bw=0000",
+    "round 6 R[7]: fw=????+ bw=0000",
+    "round 5 S1[7]: fw=????+ bw=0000",
+    "round 4 T[1]: fw=????+ bw=0000"
+   ]
+  },
+  {
+   "i": 63,
+   "j": 12,
+   "in_name": "R31",
+   "out_name": "L12",
+   "method": "split-fw",
+   "in": [
+    0,
+    1
+   ],
+   "out": [
+    524288,
+    0
+   ],
+   "clashes": [
+    "round  forward(L R)        backward(L R)",
+    "split(forward): round 4 L[6], values = {0,1,2,3,4,5,6,7,8,9,a,b,c,d,e,f}, base clashes = 0"
+   ]
+  },
+  {
+   "i": 63,
+   "j": 13,
+   "in_name": "R31",
+   "out_name": "L13",
+   "method": "split-fw",
+   "in": [
+    0,
+    1
+   ],
+   "out": [
+    262144,
+    0
+   ],
+   "clashes": [
+    "round  forward(L R)        backward(L R)",
+    "split(forward): round 4 L[6], values = {0,1,2,3,4,5,6,7,8,9,a,b,c,d,e,f}, base clashes = 0"
+   ]
+  },
+  {
+   "i": 63,
+   "j": 14,
+   "in_name": "R31",
+   "out_name": "L14",
+   "method": "split-fw",
+   "in": [
+    0,
+    1
+   ],
+   "out": [
+    131072,
+    0
+   ],
+   "clashes": [
+    "round  forward(L R)        backward(L R)",
+    "split(forward): round 4 L[6], values = {0,1,2,3,4,5,6,7,8,9,a,b,c,d,e,f}, base clashes = 0"
+   ]
+  },
+  {
+   "i": 63,
+   "j": 15,
+   "in_name": "R31",
+   "out_name": "L15",
+   "method": "split-fw",
+   "in": [
+    0,
+    1
+   ],
+   "out": [
+    65536,
+    0
+   ],
+   "clashes": [
+    "round  forward(L R)        backward(L R)",
+    "split(forward): round 4 L[6], values = {0,1,2,3,4,5,6,7,8,9,a,b,c,d,e,f}, base clashes = 0"
+   ]
+  },
+  {
+   "i": 63,
+   "j": 24,
+   "in_name": "R31",
+   "out_name": "L24",
+   "method": "base",
+   "in": [
+    0,
+    1
+   ],
+   "out": [
+    128,
+    0
+   ],
+   "clashes": [
+    "round  forward(L R)        backward(L R)",
+    "round 5 L[7]: fw=????+ bw=0000",
+    "round 6 R[7]: fw=????+ bw=0000",
+    "round 5 S1[7]: fw=????+ bw=0000",
+    "round 4 T[1]: fw=????+ bw=0000"
+   ]
+  },
+  {
+   "i": 63,
+   "j": 25,
+   "in_name": "R31",
+   "out_name": "L25",
+   "method": "base",
+   "in": [
+    0,
+    1
+   ],
+   "out": [
+    64,
+    0
+   ],
+   "clashes": [
+    "round  forward(L R)        backward(L R)",
+    "round 5 L[7]: fw=????+ bw=0000",
+    "round 6 R[7]: fw=????+ bw=0000",
+    "round 5 S1[7]: fw=????+ bw=0000",
+    "round 4 T[1]: fw=????+ bw=0000"
+   ]
+  },
+  {
+   "i": 63,
+   "j": 26,
+   "in_name": "R31",
+   "out_name": "L26",
+   "method": "base",
+   "in": [
+    0,
+    1
+   ],
+   "out": [
+    32,
+    0
+   ],
+   "clashes": [
+    "round  forward(L R)        backward(L R)",
+    "round 5 L[7]: fw=????+ bw=0000",
+    "round 6 R[7]: fw=????+ bw=0000",
+    "round 5 S1[7]: fw=????+ bw=0000",
+    "round 4 T[1]: fw=????+ bw=0000"
+   ]
+  },
+  {
+   "i": 63,
+   "j": 27,
+   "in_name": "R31",
+   "out_name": "L27",
+   "method": "base",
+   "in": [
+    0,
+    1
+   ],
+   "out": [
+    16,
+    0
+   ],
+   "clashes": [
+    "round  forward(L R)        backward(L R)",
+    "round 5 L[7]: fw=????+ bw=0000",
+    "round 6 R[7]: fw=????+ bw=0000",
+    "round 5 S1[7]: fw=????+ bw=0000",
+    "round 4 T[1]: fw=????+ bw=0000"
+   ]
+  }
+ ]
+}

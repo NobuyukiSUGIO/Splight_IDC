@@ -1,0 +1,49 @@
+{
+ "cipher": "Splight",
+ "type": "impossible_differential",
+ "mode": "nibble",
+ "rounds": 11,
+ "count": 4,
+ "pairs": [
+  {
+   "in_nibbles": [
+    11
+   ],
+   "out_nibbles": [
+    2
+   ],
+   "in_name": "R[3]",
+   "out_name": "L[2]"
+  },
+  {
+   "in_nibbles": [
+    11
+   ],
+   "out_nibbles": [
+    7
+   ],
+   "in_name": "R[3]",
+   "out_name": "L[7]"
+  },
+  {
+   "in_nibbles": [
+    15
+   ],
+   "out_nibbles": [
+    3
+   ],
+   "in_name": "R[7]",
+   "out_name": "L[3]"
+  },
+  {
+   "in_nibbles": [
+    15
+   ],
+   "out_nibbles": [
+    6
+   ],
+   "in_name": "R[7]",
+   "out_name": "L[6]"
+  }
+ ]
+}
