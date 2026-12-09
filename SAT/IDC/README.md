@@ -16,6 +16,8 @@ r ラウンド後の出力差分 β を固定して解いたとき
 | `verify_idc.py` | 独立検証: 参照実装 `../DC/splight.py` から CNF を別符号化で組み直し Kissat で再確認 |
 | `id_bit_r11.json` / `id_nibble_r11.json` | 見つかった 11 ラウンド不能差分 (ビット単位 / 切詰) |
 | `idc_attack_estimate.py` / `ESTIMATE.md` | 11R 不能差分を用いた鍵回復攻撃の計算量見積もり (SAND / Boura et al. の枠組) |
+| `idc_attack_optimized.py` / `ESTIMATE_OPT.md` | 同じ攻撃を Wang–Zhang (Des. Codes Cryptogr. 94:45, 2026) の枠組 (g 最適化・一般鍵推測) で再評価。17R は時間 2^106.7 または メモリ 2^51.8 対 |
+| `attack_detail.py` | 17R 攻撃の境界 (ラウンドごとの活性ニブルと鍵ニブル) の表示と, 暗号文側伝搬の健全性確認 |
 
 差分伝搬モデルは `../DC/splight_dc.py` の `SplightDC`(全 2^10 割当で DDT と一致を検査済み
 の S-box CNF) を流用する。探索は一度構築したモデルに各 (α, β) を assumption として

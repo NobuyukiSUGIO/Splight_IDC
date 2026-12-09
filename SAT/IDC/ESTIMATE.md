@@ -1,4 +1,9 @@
 # Splight に対する不能差分鍵回復攻撃の計算量見積もり
+> **Update**: `ESTIMATE_OPT.md` / `idc_attack_optimized.py` re-evaluate this attack with the framework of Wang and Zhang
+> (17R: time 2^106.7, or memory 2^51.8 pairs). Note that the shallow configurations (small k) in the table below are
+> inconsistent: the many-sets formula assumes that 2^63/C_N sets remove that many key bits even when fewer than
+> that many key bits are guessed (e.g. 1+11+1 has k=16). The 17/18-round rows (k >= 104) are not affected.
+
 
 `splight_idc.py` で発見・独立検証した **11 ラウンド不能差分** の前後にラウンドを付加した
 鍵回復攻撃を, SAND に対する不能差分攻撃 (`../../../SAND/CP/paper`, IEICE) と**同じ
