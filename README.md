@@ -20,7 +20,7 @@ and a complexity estimate of a key-recovery attack.
   * With the framework of Wang and Zhang (Des. Codes Cryptogr. 94:45, 2026) (`SAT/IDC/ESTIMATE_OPT.md`, `idc_attack_optimized.py`):
     17 rounds (4+11+2), data 2^61.2, time **2^106.7**, memory 2^88.2 pairs; or time 2^108.4 with memory **2^51.8** pairs
     by guessing part of the key early.
-  * 18 rounds or more (the configurations evaluated) is slower than exhaustive search in both models (>= 2^134.1).
+  * 18 rounds or more (the configurations evaluated) is slower than exhaustive search in both models (>= 2^135.1).
 
 ## Usage
 See `CP/README.md` and `SAT/IDC/README.md`. Requirements: Python 3, MiniZinc (Gecode), `python-sat`, `kissat` (for verification).
