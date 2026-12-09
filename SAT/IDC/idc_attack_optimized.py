@@ -67,7 +67,7 @@ def evaluate(rin, rout):
         for po in range(len(out_out) + 1):
             kp = sum(y for _, y in out_in[:pi]) + sum(y for _, y in out_out[:po])
             cp = sum(x for x, _ in out_in[:pi]) + sum(x for x, _ in out_out[:po])
-            for g in range(1, min(kt, K_BITS) + 1):
+            for g in range(2, min(kt, K_BITS) + 1):
                 L = lg(g)
                 D = data_log(c, L, rb, rf)
                 if D > DATA_CAP:
