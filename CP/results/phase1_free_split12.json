@@ -1,0 +1,13 @@
+{
+ "mode": "free",
+ "split": "both",
+ "results": [
+  {
+   "rounds": 12,
+   "status": "UNSAT",
+   "method": "split-bw",
+   "time": 509.6,
+   "sol": null
+  }
+ ]
+}

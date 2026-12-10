@@ -61,7 +61,7 @@ opt int: OUTPOS; int: out_pos = OUTPOS default -1;
 % ニブル単位の非関係的な伝搬ではニブル間の相関が失われるが, 場合分けで一部を取り戻す。
 opt int: SPLIT;  int: split = SPLIT default 0;
 
-constraint assert(mode in 1..2, "mode must be 1 (bit) or 2 (nibble)");
+constraint assert(mode in 1..3, "mode must be 1 (bit), 2 (nibble) or 3 (free)");
 constraint assert(split in 0..2, "SPLIT must be 0, 1 or 2");
 constraint assert(rounds >= 1, "rounds >= 1");
 constraint assert(in_pos  >= -1 /\ in_pos  < (if mode = 1 then 64 else 16 endif), "in_pos out of range");
@@ -148,8 +148,14 @@ predicate fix_boundary(array[0..15] of var ST: d, int: pos) =
     forall(q in 0..15)(d[q] = if q = pos then ACTV else ZERO endif)
   endif;
 
+% mode 3 (free): 境界は 27 状態を自由に取れる (活性数の上限なし)。必要なのは
+%   「差分が確実に非零」 = いずれかのニブルが非零フラグ付きの状態 (厳密値 1..F, '*' 系)
+%   であることだけ。零を含む境界は (零差分が自明に不能になるため) 許さない。
+set of int: NZSTATES = {1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,17,18,19,20,22,24,25};
 predicate free_boundary(array[0..15] of var ST: d, int: maxact) =
-  if mode = 1 then
+  if mode = 3 then
+    exists(q in 0..15)(d[q] in NZSTATES)
+  elseif mode = 1 then
     forall(q in 0..15)(d[q] in 0..15) /\
     let { int: m = min(maxact, 64) } in
       sum(q in 0..15)(HW[d[q]]) in 1..m
